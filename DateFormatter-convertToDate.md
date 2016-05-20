@@ -10,8 +10,9 @@ Returns a **Date** object representing the given _timestamp_ or a **Date** objec
 
 ## Parameters
 
-_timestamp_
-The optional timestamp from which the **Date** object should be created. 
+| Parameter | Description |
+|---|
+| timestamp | The optional timestamp from which the **Date** object should be created. |
 
 ## Return value
 
