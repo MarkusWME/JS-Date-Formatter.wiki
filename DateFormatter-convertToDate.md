@@ -11,7 +11,7 @@ Returns a **Date** object representing the given _timestamp_ or a **Date** objec
 ## Parameters
 
 | Parameter | Description |
-|---|
+| --- | --- |
 | timestamp | The optional timestamp from which the **Date** object should be created. |
 
 ## Return value
