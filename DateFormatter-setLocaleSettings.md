@@ -23,7 +23,7 @@ The settings **object** has the following fields:
 * _monthsShort_: Array of month name abbreviations (starting with the abbreviation of January and ending with the abbreviation of Sunday).
 * _ampm_: Array for the definition of the AM and PM texts.
 
-See the [examples](#Examples) for more information about the format of the settings **object**.
+See the [examples](#examples) for more information about the format of the settings **object**.
 
 ## Return value
 
