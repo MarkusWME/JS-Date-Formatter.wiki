@@ -1,6 +1,6 @@
 # convertToDate
 
-DateFormatter - convertToDate
+[DateFormatter](https://github.com/MarkusWME/JS-Date-Formatter/wiki/DateFormatter) - convertToDate
 
 ## Description
 
